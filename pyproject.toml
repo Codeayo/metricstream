@@ -1,0 +1,9 @@
+[project]
+name = "metricstream"
+version = "1.0.0"
+description = "Idempotent SaaS ETL pipeline, Star Schema warehouse, and Product/BI analytics."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
